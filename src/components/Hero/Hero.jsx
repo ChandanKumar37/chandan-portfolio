@@ -73,7 +73,7 @@ function Hero() {
           {/* Social Icons */}
           <div className="flex gap-6 mt-8 text-3xl">
             <a
-              href="https://github.com/"
+              href="https://github.com/ChandanKumar37"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-blue-500 transition"
