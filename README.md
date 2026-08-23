@@ -121,7 +121,7 @@ I am a Computer Science Engineering graduate with an interest in **software deve
 ## 📫 Connect With Me
 
 * **GitHub:** [ChandanKumar37](https://github.com/ChandanKumar37)
-* **LinkedIn:** [Chandan Kumar](https://www.linkedin.com/in/chandan-kumar2910/)
+* **LinkedIn:** [Chandan Kumar](https://www.linkedin.com/in/chandankumar2910/)
 
 ## ⭐ Support
 
