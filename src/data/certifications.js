@@ -1,36 +1,36 @@
-import python from "../assets/certificates/python.png";
+import algorithmic from "../assets/certificates/algorithmic.png";
+import artificial_Intelligence from "../assets/certificates/artificial_Intelligence.png";
 import database from "../assets/certificates/database.png";
-import django from "../assets/certificates/django.png";
-import javascript from "../assets/certificates/javascript.png";
+import python from "../assets/certificates/python.png";
 
 const certifications = [
   {
     id: 1,
-    title: "Using Python to Access Web Data",
+    title: "Algorithmic Toolbox",
     issuer: "Coursera",
-    image: python,
-    link: "https://coursera.org/share/05c827dbf7b038b1b3367d982b9fa57c",
+    image: algorithmic,
+    link: "https://coursera.org/share/3b74ede4bfde3b4c67af9c9e3525da72",
   },
   {
     id: 2,
-    title: "Using Databases with Python",
+    title: "Introduction to Artificial Intelligence (AI)",
+    issuer: "Coursera",
+    image: artificial_Intelligence,
+    link: "https://coursera.org/share/988ca7c485af5c13d144ad693bce4409",
+  },
+  {
+    id: 3,
+    title: "Databases",
     issuer: "Coursera",
     image: database,
     link: "https://coursera.org/share/79d4c35f2faaf027001dca318e000c3a",
   },
   {
-    id: 3,
-    title: "Building Web Applications in Django",
-    issuer: "Coursera",
-    image: django,
-    link: "#",
-  },
-  {
     id: 4,
-    title: "Using JavaScript and JSON",
+    title: "Python for Everybody",
     issuer: "Coursera",
-    image: javascript,
-    link: "#",
+    image: python,
+    link: "https://coursera.org/share/05c827dbf7b038b1b3367d982b9fa57c",
   },
 ];
 
