@@ -82,7 +82,7 @@ function Hero() {
             </a>
 
             <a
-              href="https://linkedin.com/"
+              href="https://www.linkedin.com/in/chandankumar2910/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-blue-500 transition"
