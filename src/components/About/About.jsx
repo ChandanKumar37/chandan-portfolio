@@ -13,10 +13,72 @@ function About() {
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
 
-          {/* Left Side */}
+          {/* Left Side - Developer Code Card */}
           <div className="flex justify-center">
-            <div className="w-80 h-80 rounded-2xl bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-6xl font-bold text-blue-500 dark:text-blue-400 shadow-xl transition-colors duration-500">
-              CK
+            <div className="w-80 h-80 rounded-2xl bg-slate-900 dark:bg-slate-800 shadow-xl border border-slate-700 overflow-hidden">
+
+              {/* Terminal Header */}
+              <div className="flex items-center gap-2 px-5 py-4 border-b border-slate-700">
+                <span className="w-3 h-3 rounded-full bg-red-400"></span>
+                <span className="w-3 h-3 rounded-full bg-yellow-400"></span>
+                <span className="w-3 h-3 rounded-full bg-green-400"></span>
+
+                <span className="ml-3 text-xs text-slate-400">
+                  developer
+                </span>
+              </div>
+
+              {/* Code */}
+              <div className="p-6 text-sm md:text-base font-mono leading-7">
+
+                <p>
+                  <span className="text-purple-400">const</span>{" "}
+                  <span className="text-blue-400">developer</span>{" "}
+                  <span className="text-white">=</span>{" "}
+                  <span className="text-yellow-300">{"{"}</span>
+                </p>
+
+                <p className="pl-4">
+                  <span className="text-blue-300">name:</span>{" "}
+                  <span className="text-green-400">
+                    "Chandan Kumar"
+                  </span>
+                  ,
+                </p>
+
+                <p className="pl-4">
+                  <span className="text-blue-300">role:</span>{" "}
+                  <span className="text-green-400">
+                    "Software Engineer"
+                  </span>
+                  ,
+                </p>
+
+                <p className="pl-4">
+                  <span className="text-blue-300">focus:</span>{" "}
+                  <span className="text-green-400">
+                    "Backend Development"
+                  </span>
+                  ,
+                </p>
+
+                <p className="pl-4">
+                  <span className="text-blue-300">passion:</span>{" "}
+                  <span className="text-green-400">
+                    "Building Solutions"
+                  </span>
+                </p>
+
+                <p>
+                  <span className="text-yellow-300">{"};"}</span>
+                </p>
+
+                {/* Comment */}
+                <p className="mt-5 text-slate-500 text-xs">
+                  // Always learning. Always building.
+                </p>
+
+              </div>
             </div>
           </div>
 
