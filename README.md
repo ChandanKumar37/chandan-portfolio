@@ -129,4 +129,4 @@ If you find this portfolio interesting, feel free to **star the repository** and
 
 ---
 
-### Built with ❤️ by Chandan Kumar
+### Built by Chandan Kumar
