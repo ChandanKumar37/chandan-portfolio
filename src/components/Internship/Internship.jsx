@@ -46,7 +46,7 @@ function Internship() {
               </h3>
 
               <p className="text-blue-500 font-semibold">
-                KoiReader
+                KoiReader Technologies 
               </p>
             </div>
           </div>
